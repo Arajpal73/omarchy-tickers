@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "tzunami.tickers",
+  "name": "Tickers",
+  "version": "1.0.0",
+  "author": "tzunami",
+  "description": "Stocks, crypto, currencies and metals priced in any set of units",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Tickers",
+    "description": "Rotating price ticker with a multi-unit price table popup",
+    "category": "Info",
+    "allowMultiple": false,
+    "defaultSection": "center"
+  }
+}
